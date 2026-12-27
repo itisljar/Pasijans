@@ -49,3 +49,7 @@ i zapisuje rezultat u `test.txt`.
 ## Postavke
 
 Postavke i statistika nalaze se u registru, u `HKEY_CURRENT_USER\Software\Pasijans`.
+
+## Licenca
+
+[MIT](LICENSE): svatko smije slobodno preuzeti, koristiti, mijenjati i dijeliti ovaj kod, uz zadržavanje obavijesti o autorskom pravu i tekst licence.
